@@ -1,0 +1,43 @@
+/* TABLETTE */
+@media (min-width: 768px){
+  .titre{
+    font-size: 50px;
+  }
+  .nom {
+    font-size: 50px;
+  }
+
+  .competences{
+    flex-direction: row;
+  }
+
+  .projet{
+    max-width: 640px;
+  }
+}
+
+/* DESKTOP */
+@media (min-width: 1025px){
+  .titre{
+    font-size: 60px;
+  }
+  .nom {
+    font-size: 60px;
+  }
+
+  .liste-projets{
+    
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+  }
+
+  .projet{
+    width: 30%;
+
+  }
+  .menu>a {
+    gap: 20px;
+  }
+}

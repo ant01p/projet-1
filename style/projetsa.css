@@ -1,0 +1,127 @@
+body{
+  font-family: Verdana, Arial, sans-serif;
+  background: #0a0a0a;
+  color: #ffffff;
+}
+
+.contenu{
+  width: 92%;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  padding-top: 26px;
+  padding-bottom: 44px;
+}
+
+/* Titre page "mes projets" */
+.titre-page{
+  font-size: 26px;
+  font-weight: bold;
+  padding-top: 18px;
+  padding-bottom: 20px;
+}
+
+/* main */
+.liste-projets{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Carte projet */
+.projet{
+  width: 100%;
+  max-width: 520px;
+  text-align: left;
+  padding: 18px;
+  border-radius: 18px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(255,255,255,0.03);
+  margin: 10px;
+}
+
+.cadreimage-projet{
+  height: 150px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(255,255,255,0.02);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgba(255,255,255,0.6);
+  font-size: 14px;
+  margin-bottom: 14px;
+  overflow: hidden;
+}
+
+.cadreimage-projet img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: cover;
+}
+
+.cadreimage-projet img_php {
+  width: 100px;
+}
+
+.titre-projet{
+  font-size: 26px;
+  font-weight: bold;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.description-projet{
+  font-size: 16px;
+  line-height: 1.5;
+  color: rgba(255,255,255,0.6);
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+
+.boutons{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.boutons{
+  justify-content: space-evenly;
+}
+
+.bouton{
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #ffffff;
+
+  padding: 10px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(255,255,255,0.06);
+  margin-bottom: 10px;
+}
+
+.bouton:hover{
+  background: rgba(255,255,255,0.10);
+  border-color: rgba(255,255,255,0.18);
+}
+
+.bouton-simple{
+  background: transparent;
+}
+
+.note{
+  color: rgba(255,255,255,0.6);
+  padding-top: 22px;
+}
+
+.footer{
+  text-align: center;
+  padding-top: 18px;
+  padding-bottom: 26px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  color: rgba(255,255,255,0.6);
+}
